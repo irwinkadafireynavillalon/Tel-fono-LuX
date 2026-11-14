@@ -1,0 +1,6 @@
+{
+  "name": "Teléfono KDF",
+  "description": "Aplicación de teléfono de alta gama con grabación de llamadas, llamadas Wi-Fi (VoWiFi), seguridad KDF A&O y especificación técnica para ingenieros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
